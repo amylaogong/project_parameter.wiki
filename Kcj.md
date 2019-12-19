@@ -1,0 +1,16 @@
+myCommandCamplv01,,castle_mainblue1,2,20,90,10,3,1.0
+myCommandCamplv02,,castle_mainblue2,2,20,100,20,3,1.2
+myCommandCamplv03,,castle_mainblue3,2,20,110,20,3,1.3
+enemyCommandCamplv01,,castle_mainred1,2,20,90,10,3,1.0
+enemyCommandCamplv02,,castle_mainred2,2,20,100,20,3,1.2
+enemyCommandCamplv03,,castle_mainred3,2,20,110,20,3,1.3
+myMilitaryCamplv01,,castle_bluelv01,1,10,30,8,3,0.5
+myMilitaryCamplv02,,castle_bluelv02,1,10,40,10,3,0.8
+myMilitaryCamplv03,,castle_bluelv03,1,10,50,15,3,1.0
+enemyMilitaryCamplv01,,castle_redlv01,1,10,30,8,3,0.5
+enemyMilitaryCamplv02,,castle_redlv02,1,10,40,10,3,0.8
+enemyMilitaryCamplv03,,castle_redlv03,1,10,50,15,3,1.0
+nobodyMilitaryCamplv01,,castle_nobody,1,7,30,30,1,0
+myInspireCamplv01,,inspireblue,3,10,25,30,1,0.5
+enemyInspireCamplv01,,inspirered,3,10,25,30,1,0.5
+nobodyInspireCamplv01,,inspirenobody,3,10,25,30,1,0
